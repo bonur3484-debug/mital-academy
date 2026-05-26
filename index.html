@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Каталог</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Каталог</h1>
+    <p class="subtitle">Барча маҳсулотлар</p>
+  </header>
+
+  <main>
+    <!-- Фильтр тугмалари -->
+    <div class="filters" id="filters">
+      <button class="filter-btn active" data-filter="all">Барчаси</button>
+      <!-- Категориялар script.js дан автоматик қўшилади -->
+    </div>
+
+    <!-- Расмлар grid -->
+    <div class="gallery" id="gallery">
+      <!-- Карточкалар script.js дан автоматик генерация бўлади -->
+    </div>
+
+    <!-- Modal (катта кўриш) -->
+    <div class="modal" id="modal">
+      <button class="modal-close" id="modalClose">✕</button>
+      <img src="" alt="" id="modalImg" />
+      <div class="modal-info">
+        <h2 id="modalTitle"></h2>
+        <p id="modalDesc"></p>
+        <span class="modal-price" id="modalPrice"></span>
+      </div>
+    </div>
+    <div class="modal-overlay" id="overlay"></div>
+  </main>
+
+  <footer>
+    <p>© 2025 Каталог. Барча ҳуқуқлар ҳимояланган.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
